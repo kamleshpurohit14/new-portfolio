@@ -4020,3 +4020,5 @@ ul { list-style: none; }
 @media (max-width: 860px) { .nav-list { gap: 0; } .nav-link { border-radius: 0; padding: 14px 24px; } .nav-link:hover { transform: none; } .nav-link[href="#contact"] { margin: 12px 24px 16px; border-radius: 10px; text-align: center; } }
 
 #contact .contact-line-copy{justify-content:space-between;gap:8px}#contact .contact-email-link{display:flex;align-items:center;gap:12px;color:inherit;text-decoration:none;min-width:0;overflow-wrap:anywhere}#contact .copy-email-btn{display:inline-flex;align-items:center;gap:5px;padding:5px 10px;border-radius:7px;font-size:12px;font-weight:600;color:#38bdf8;background:rgba(56,189,248,.12);border:1px solid rgba(56,189,248,.32);cursor:pointer;flex-shrink:0;transition:.2s}#contact .copy-email-btn:hover{background:#22d3ee;color:#041326;border-color:#22d3ee}#contact .copy-email-btn.copied{background:rgba(16,185,129,.22);color:#6ee7b7;border-color:rgba(52,211,153,.55)}
+
+.form-status{margin-top:12px;font-size:13.5px;font-weight:500;min-height:20px;color:#38bdf8}.form-status.ok{color:#6ee7b7}.form-status.warn{color:#fcd34d}
