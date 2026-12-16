@@ -67,3 +67,20 @@ if (prefersReducedMotion) {
 } else {
   animatedEls.forEach((el) => el.classList.add("in-view"));
 }
+
+// Top Navbar Scroll Progress
+const navbarEl = document.querySelector(".navbar");
+if (navbarEl) {
+  const progressBar = document.createElement("div");
+  progressBar.className = "nav-scroll-bar";
+  navbarEl.appendChild(progressBar);
+  const updateScrollBar = () => {
+    const st = window.scrollY || document.documentElement.scrollTop;
+    const dh = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+    progressBar.style.width = (dh > 0 ? (st / dh) * 100 : 0) + "%";
+  };
+  window.addEventListener("scroll", updateScrollBar, { passive: true });
+  window.addEventListener("load", updateScrollBar);
+}
+
+const cb=document.getElementById('copyEmailBtn');if(cb){cb.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(cb.dataset.email);cb.classList.add('copied');cb.innerHTML='<i class="fa-solid fa-check"></i> <span>Copied!</span>';setTimeout(()=>{cb.classList.remove('copied');cb.innerHTML='<i class="fa-regular fa-copy"></i> <span>Copy</span>'},2200)}catch(e){location.href='mailto:'+cb.dataset.email}})}

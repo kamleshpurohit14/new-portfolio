@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kamleshpurohit14.github.io/new-portfolio/sitemap.xml
