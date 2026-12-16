@@ -89,7 +89,7 @@ ul { list-style: none; }
    Scroll reveal
    ============================ */
 [data-animate] {
-  opacity: 0;
+  opacity: 1;
   transform: translateY(14px);
   transition: opacity 0.5s ease, transform 0.5s ease;
 }
@@ -1221,7 +1221,7 @@ ul { list-style: none; }
 
 /* Smooth scroll reveal */
 [data-animate] {
-  opacity: 0;
+  opacity: 1;
   transform: translateY(24px) scale(0.985);
   filter: blur(4px);
   transition:
